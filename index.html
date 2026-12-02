@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Petrosa — Global Marketplace</title>
+  <meta name="description" content="Petrosa is a global marketplace to buy and sell products and services.">
+  <style>
+    :root { --blue:#1769e0; --ink:#14243a; --muted:#64748b; --bg:#f4f7fb; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Arial, sans-serif; color:var(--ink); background:var(--bg); }
+    header { background:#fff; border-bottom:1px solid #e5eaf2; padding:18px 6%; display:flex; justify-content:space-between; align-items:center; }
+    .logo { font-size:27px; font-weight:800; color:var(--blue); }
+    nav a { color:#334155; text-decoration:none; margin-left:20px; font-size:14px; }
+    .hero { padding:65px 6% 55px; background:linear-gradient(120deg,#eaf2ff,#fff); text-align:center; }
+    h1 { font-size:clamp(32px,5vw,52px); margin:0 0 14px; }
+    .hero p { color:var(--muted); font-size:18px; margin:0 auto 26px; max-width:650px; line-height:1.5; }
+    .search { display:flex; gap:10px; max-width:650px; margin:auto; }
+    input { flex:1; min-width:0; padding:15px; border:1px solid #d7dfeb; border-radius:9px; font-size:15px; }
+    button { border:0; border-radius:9px; padding:15px 22px; background:var(--blue); color:white; font-weight:700; }
+    main { padding:38px 6%; max-width:1200px; margin:auto; }
+    h2 { margin:0 0 20px; font-size:25px; }
+    .categories { display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:14px; }
+    .category,.listing { background:white; border:1px solid #e7edf5; border-radius:14px; padding:20px; }
+    .category { text-align:center; font-weight:700; }
+    .emoji { display:block; font-size:30px; margin-bottom:10px; }
+    .listings { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; }
+    .listing .pic { height:125px; border-radius:10px; background:#edf3fc; display:grid; place-items:center; font-size:42px; margin-bottom:14px; }
+    .listing p { color:var(--muted); margin:8px 0; font-size:14px; }
+    .price { color:var(--blue); font-weight:800; }
+    footer { padding:28px 6%; text-align:center; color:var(--muted); font-size:13px; }
+    @media(max-width:600px){ nav a { margin-left:9px; font-size:12px; } .search { flex-direction:column; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Petrosa</div>
+    <nav><a href="#categories">Categories</a><a href="#listings">Explore</a><a href="#about">About</a></nav>
+  </header>
+  <section class="hero">
+    <h1>Discover. Buy. Sell.</h1>
+    <p>Your global marketplace to find products and services, and connect with people around the world.</p>
+    <div class="search"><input aria-label="Search" placeholder="What are you looking for?"><button type="button">Search</button></div>
+  </section>
+  <main>
+    <section id="categories">
+      <h2>Explore categories</h2>
+      <div class="categories">
+        <div class="category"><span class="emoji">🚗</span>Vehicles</div>
+        <div class="category"><span class="emoji">📱</span>Electronics</div>
+        <div class="category"><span class="emoji">🏡</span>Property</div>
+        <div class="category"><span class="emoji">👕</span>Fashion</div>
+        <div class="category"><span class="emoji">🛋️</span>Home & Furniture</div>
+        <div class="category"><span class="emoji">🛠️</span>Services</div>
+      </div>
+    </section>
+    <section id="listings" style="margin-top:42px">
+      <h2>Featured listings</h2>
+      <div class="listings">
+        <article class="listing"><div class="pic">🚘</div><strong>Example car listing</strong><p>Demo listing · Morocco</p><div class="price">Price on request</div></article>
+        <article class="listing"><div class="pic">💻</div><strong>Example laptop listing</strong><p>Demo listing · Worldwide</p><div class="price">Price on request</div></article>
+        <article class="listing"><div class="pic">🛋️</div><strong>Example home item</strong><p>Demo listing · Worldwide</p><div class="price">Price on request</div></article>
+      </div>
+    </section>
+    <section id="about" style="margin-top:42px">
+      <h2>About Petrosa</h2>
+      <p style="color:#64748b;line-height:1.6">Petrosa is a marketplace concept for discovering products and services across countries. This starter page is a visual prototype only.</p>
+    </section>
+  </main>
+  <footer>© 2026 Petrosa · Marketplace prototype</footer>
+</body>
+</html>
